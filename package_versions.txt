@@ -2,7 +2,7 @@ NAME                          VERSION           TYPE
 @socket.io/component-emitter  3.1.2             npm                    
 @socket.io/component-emitter  UNKNOWN           npm   (+1 duplicate)   
 @types/cors                   2.8.19            npm                    
-@types/node                   26.6.11           npm                    
+@types/node                   26.6.12           npm                    
 @types/ws                     8.18.2            npm                    
 accepts                       1.3.9             npm                    
 acl-libs                      2.3.2-r1          apk                    
@@ -13,7 +13,7 @@ alpine-keys                   2.6-r0            apk
 alpine-release                3.24.4-r0         apk                    
 ansi-regex                    5.0.1             npm                    
 ansi-styles                   4.3.0             npm                    
-apk-tools                     3.0.11-r0         apk                    
+apk-tools                     3.0.12-r0         apk                    
 array-flatten                 1.1.1             npm                    
 async                         3.2.6             npm                    
 bash                          5.3.9-r1          apk                    
@@ -80,7 +80,7 @@ ini                           2.0.0             npm
 ipaddr.js                     1.9.1             npm                    
 is-fullwidth-code-point       3.0.0             npm                    
 jq                            1.8.2-r0          apk                    
-libapk                        3.0.11-r0         apk                    
+libapk                        3.0.12-r0         apk                    
 libattr                       2.5.2-r2          apk                    
 libbsd                        0.12.2-r0         apk                    
 libcrypto3                    3.5.10-r0         apk                    
@@ -113,7 +113,7 @@ negotiator                    0.6.5             npm
 netcat-openbsd                1.234.1-r0        apk                    
 nghttp2-libs                  1.70.0-r0         apk                    
 node-gyp-build                4.8.4             npm                    
-nodejs                        24.22.3-r0        apk                    
+nodejs                        24.24.0-r0        apk                    
 object-assign                 4.1.1             npm                    
 object-inspect                1.14.0            npm                    
 on-finished                   2.4.2             npm                    
@@ -122,7 +122,7 @@ parseurl                      1.3.3             npm
 path-to-regexp                0.1.13            npm                    
 procps-ng                     4.0.6-r0          apk                    
 proxy-addr                    2.0.8             npm                    
-qs                            6.16.2            npm                    
+qs                            6.16.3            npm                    
 range-parser                  1.2.1             npm                    
 raw-body                      2.5.3             npm                    
 readline                      8.3.3-r1          apk                    
@@ -163,7 +163,7 @@ utmps-libs                    0.1.3.3-r0        apk
 uuid                          10.0.0            npm                    
 vary                          1.1.2             npm                    
 wrap-ansi                     7.0.0             npm                    
-ws                            8.23.1            npm                    
+ws                            8.23.2            npm                    
 y18n                          5.0.8             npm                    
 yargs                         16.2.2            npm                    
 yargs-parser                  20.2.9            npm                    
