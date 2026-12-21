@@ -26,7 +26,7 @@ RUN \
     SYNCLOUNGE_RELEASE=$(curl -sX GET "https://registry.npmjs.org/synclounge/" \
       | jq -r '."dist-tags".latest'); \
   fi && \
-  npm install -g --omit=dev synclounge@"$SYNCLOUNGE_RELEASE" --unsafe && \
+  npm install -g --omit=dev synclounge@"$SYNCLOUNGE_RELEASE" && \
   npm prune --omit=dev && \
   printf "Linuxserver.io version: ${VERSION}\nBuild-date: ${BUILD_DATE}" > /build_version && \
   echo "**** cleanup ****" && \
